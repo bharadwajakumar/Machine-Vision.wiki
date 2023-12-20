@@ -15,7 +15,7 @@ http://16385.courses.cs.cmu.edu/spring2021/lectures
 
 
 ## Books
-[Rafael C. Gonzalez, Richard E. Wods - Digital Image Processing (2017, Pearson) - libgen.li_compressed.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13726163/Rafael.C.Gonzalez.Richard.E.Wods.-.Digital.Image.Processing.2017.Pearson.-.libgen.li_compressed.pdf)
+[Rafael C. Gonzalez, Richard E. Wods - Digital Image Processing ](https://github.com/bharadwajakumar/Machine-Vision/files/13726163/Rafael.C.Gonzalez.Richard.E.Wods.-.Digital.Image.Processing.2017.Pearson.-.libgen.li_compressed.pdf)
 
 [Uploading Milan Sonka, Vaclav Hlavac, Roger Boyle - Image Processing, Analysis, and Machine Vision-CL Engineering (2014).pdf…]()
 
