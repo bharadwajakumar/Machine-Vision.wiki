@@ -12,13 +12,21 @@ https://www.engppt.com/2012/09/computer-vision-ppt-and-pdf-lecture_6.html
 
 http://16385.courses.cs.cmu.edu/spring2021/lectures
 
+https://courses.cs.washington.edu/courses/cse455/23wi/
 
+https://cis.temple.edu/~latecki/Courses/AI-Fall12/Lectures/
 
-## Books
-[Rafael C. Gonzalez, Richard E. Wods - Digital Image Processing ](https://github.com/bharadwajakumar/Machine-Vision/files/13726163/Rafael.C.Gonzalez.Richard.E.Wods.-.Digital.Image.Processing.2017.Pearson.-.libgen.li_compressed.pdf)
+https://www.cs.cornell.edu/courses/cs4670/2018sp/
+
+https://cs.brown.edu/courses/cs143/2013/
+
+http://vision.stanford.edu/teaching/cs131_fall1718/files/
+
+## Books 
 
 [Uploading Milan Sonka, Vaclav Hlavac, Roger Boyle - Image Processing, Analysis, and Machine Vision-CL Engineering (2014).pdf…]()
 
+[Rafael C. Gonzalez, Richard E. Wods - Digital Image Processing (2017, Pearson).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13726181/Rafael.C.Gonzalez.Richard.E.Wods.-.Digital.Image.Processing.2017.Pearson.pdf)
 
 
 ## Syllabus
