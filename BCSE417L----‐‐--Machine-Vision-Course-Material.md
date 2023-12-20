@@ -22,6 +22,8 @@ https://cs.brown.edu/courses/cs143/2013/
 
 http://vision.stanford.edu/teaching/cs131_fall1718/files/
 
+https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
+
 ## Books 
 
 [Uploading Milan Sonka, Vaclav Hlavac, Roger Boyle - Image Processing, Analysis, and Machine Vision-CL Engineering (2014).pdf…]()
