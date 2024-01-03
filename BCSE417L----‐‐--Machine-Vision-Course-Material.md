@@ -30,6 +30,11 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 
 [Rafael C. Gonzalez, Richard E. Wods - Digital Image Processing (2017, Pearson).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13726181/Rafael.C.Gonzalez.Richard.E.Wods.-.Digital.Image.Processing.2017.Pearson.pdf)
 
+[Alan C. Bovik - The Essential Guide to Image Processing-Academic Press (2009).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815210/Alan.C.Bovik.-.The.Essential.Guide.to.Image.Processing-Academic.Press.2009.pdf)
+
+
+[S. Jayaraman - Digital Image Processing-Tata McGraw-Hill Education (2009).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815220/S.Jayaraman.-.Digital.Image.Processing-Tata.McGraw-Hill.Education.2009.pdf)
+
 
 ## Syllabus
 
@@ -37,6 +42,8 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 
 
 ## Course Plan
+
+[BCSE417L_Machine_Vision_Course_plan[1].pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815238/BCSE417L_Machine_Vision_Course_plan.1.pdf)
 
 
 ## Materials
