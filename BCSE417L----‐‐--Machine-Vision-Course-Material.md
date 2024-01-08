@@ -49,3 +49,6 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 ## Materials
 
 https://gsp.humboldt.edu/olm/Courses/GSP_216/lessons/composites.html
+
+https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/OWENS/LECT14/lecture12.html
+
