@@ -52,3 +52,12 @@ https://gsp.humboldt.edu/olm/Courses/GSP_216/lessons/composites.html
 
 https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/OWENS/LECT14/lecture12.html
 
+https://en.wikipedia.org/wiki/Histogram_equalization
+
+https://homepages.inf.ed.ac.uk/rbf/HIPR2/arthops.htm
+
+https://homepages.inf.ed.ac.uk/rbf/HIPR2/stretch.htm
+
+
+
+
