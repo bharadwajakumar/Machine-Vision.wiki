@@ -61,10 +61,11 @@ https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/OWENS/LECT14/lecture12.
 
 https://en.wikipedia.org/wiki/Histogram_equalization
 
-https://homepages.inf.ed.ac.uk/rbf/HIPR2/arthops.htm
+https://homepages.inf.ed.ac.uk/rbf/HIPR2/wksheets.htm
 
-https://homepages.inf.ed.ac.uk/rbf/HIPR2/stretch.htm
 
 https://www.drssridhar.com/?page_id=45
 
+[Spatial_filters.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018110/Spatial_filters.pdf)
 
+[DIP_Lecture6.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018111/DIP_Lecture6.pdf)
