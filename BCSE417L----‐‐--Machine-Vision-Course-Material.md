@@ -36,6 +36,13 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 [S. Jayaraman - Digital Image Processing-Tata McGraw-Hill Education (2009).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815220/S.Jayaraman.-.Digital.Image.Processing-Tata.McGraw-Hill.Education.2009.pdf)
 
 
+## BOOKS on OPENCV
+
+[Adrian Rosebrock - Practical Python and OpenCV-Py Image Search.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018024/Adrian.Rosebrock.-.Practical.Python.and.OpenCV-Py.Image.Search.pdf)
+
+[Robert Laganiere - Opencv 3 Computer Vision Application_compressed.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018078/Robert.Laganiere.-.Opencv.3.Computer.Vision.Application_compressed.pdf)
+
+
 ## Syllabus
 
 [Machine Vision Syllabus.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13726025/Machine.Vision.Syllabus.pdf)
