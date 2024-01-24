@@ -69,3 +69,8 @@ https://www.drssridhar.com/?page_id=45
 [Spatial_filters.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018110/Spatial_filters.pdf)
 
 [DIP_Lecture6.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018111/DIP_Lecture6.pdf)
+
+https://analyticsindiamag.com/a-guide-to-different-types-of-noises-and-image-denoising-methods/
+
+
+[1505.03489.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14033092/1505.03489.pdf)
