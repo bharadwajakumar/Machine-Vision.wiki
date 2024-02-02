@@ -77,3 +77,7 @@ https://analyticsindiamag.com/a-guide-to-different-types-of-noises-and-image-den
 https://medium.com/@anishaswain/noise-filtering-in-digital-image-processing-d12b5266847c
 
 https://support.ptc.com/help/mathcad/r9.0/en/index.html#page/PTC_Mathcad_Help/wiener_filtering.html
+
+https://www.geeksforgeeks.org/thresholding-based-image-segmentation/
+
+https://www.baeldung.com/cs/otsu-segmentation
