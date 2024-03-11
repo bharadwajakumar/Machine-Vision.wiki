@@ -36,6 +36,9 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 [S. Jayaraman - Digital Image Processing-Tata McGraw-Hill Education (2009).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815220/S.Jayaraman.-.Digital.Image.Processing-Tata.McGraw-Hill.Education.2009.pdf)
 
 
+
+[Rafael C. Gonzalez, Richard E. Woods - Digital Image Processing-Pearson (2007).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14553159/Rafael.C.Gonzalez.Richard.E.Woods.-.Digital.Image.Processing-Pearson.2007.pdf)
+
 ## BOOKS on OPENCV
 
 [Adrian Rosebrock - Practical Python and OpenCV-Py Image Search.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018024/Adrian.Rosebrock.-.Practical.Python.and.OpenCV-Py.Image.Search.pdf)
