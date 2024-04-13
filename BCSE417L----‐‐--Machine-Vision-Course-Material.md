@@ -84,3 +84,7 @@ https://support.ptc.com/help/mathcad/r9.0/en/index.html#page/PTC_Mathcad_Help/wi
 https://www.geeksforgeeks.org/thresholding-based-image-segmentation/
 
 https://www.baeldung.com/cs/otsu-segmentation
+
+https://medium.com/@VK_Venkatkumar/optical-flow-shi-tomasi-corner-detection-sparse-lucas-kanade-horn-schunck-dense-gunnar-e1dae9600df
+
+https://nanonets.com/blog/optical-flow/
