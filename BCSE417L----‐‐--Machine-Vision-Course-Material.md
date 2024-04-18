@@ -88,3 +88,8 @@ https://www.baeldung.com/cs/otsu-segmentation
 https://medium.com/@VK_Venkatkumar/optical-flow-shi-tomasi-corner-detection-sparse-lucas-kanade-horn-schunck-dense-gunnar-e1dae9600df
 
 https://nanonets.com/blog/optical-flow/
+
+[optical-flow.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/15028384/optical-flow.pdf)
+
+
+[optical-1.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/15028385/optical-1.pdf)
