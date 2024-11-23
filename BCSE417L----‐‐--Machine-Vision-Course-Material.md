@@ -1,5 +1,7 @@
 ##  Course Slides links for different Universities
 
+http://6.869.csail.mit.edu/fa12/materials.html
+
 https://inst.eecs.berkeley.edu/~cs280/sp15/
 
 https://filebox.ece.vt.edu/~jbhuang/teaching/ece5554-4554/fa17/lectures.html
