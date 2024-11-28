@@ -28,18 +28,16 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 
 ## Books 
 
-[Uploading Milan Sonka, Vaclav Hlavac, Roger Boyle - Image Processing, Analysis, and Machine Vision-CL Engineering (2014).pdf…]()
+[Rafael C. Gonzalez, Richard E. Wods - Digital Image Processing  Version 3](https://github.com/bharadwajakumar/Machine-Vision/files/13726181/Rafael.C.Gonzalez.Richard.E.Wods.-.Digital.Image.Processing.2017.Pearson.pdf)
 
-[Rafael C. Gonzalez, Richard E. Wods - Digital Image Processing (2017, Pearson).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13726181/Rafael.C.Gonzalez.Richard.E.Wods.-.Digital.Image.Processing.2017.Pearson.pdf)
-
-[Alan C. Bovik - The Essential Guide to Image Processing-Academic Press (2009).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815210/Alan.C.Bovik.-.The.Essential.Guide.to.Image.Processing-Academic.Press.2009.pdf)
+[Alan C. Bovik - The Essential Guide to Image Processing ](https://github.com/bharadwajakumar/Machine-Vision/files/13815210/Alan.C.Bovik.-.The.Essential.Guide.to.Image.Processing-Academic.Press.2009.pdf)
 
 
-[S. Jayaraman - Digital Image Processing-Tata McGraw-Hill Education (2009).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815220/S.Jayaraman.-.Digital.Image.Processing-Tata.McGraw-Hill.Education.2009.pdf)
+[S. Jayaraman - Digital Image Processing-Tata McGraw-Hill Education](https://github.com/bharadwajakumar/Machine-Vision/files/13815220/S.Jayaraman.-.Digital.Image.Processing-Tata.McGraw-Hill.Education.2009.pdf)
 
 
 
-[Rafael C. Gonzalez, Richard E. Woods - Digital Image Processing-Pearson (2007).pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14553159/Rafael.C.Gonzalez.Richard.E.Woods.-.Digital.Image.Processing-Pearson.2007.pdf)
+[Rafael C. Gonzalez, Richard E. Woods - Digital Image Processing-Pearson Version 2](https://github.com/bharadwajakumar/Machine-Vision/files/14553159/Rafael.C.Gonzalez.Richard.E.Woods.-.Digital.Image.Processing-Pearson.2007.pdf)
 
 ## BOOKS on OPENCV
 
