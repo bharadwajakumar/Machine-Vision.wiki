@@ -39,6 +39,10 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 
 [Rafael C. Gonzalez, Richard E. Woods - Digital Image Processing-Pearson Version 2](https://github.com/bharadwajakumar/Machine-Vision/files/14553159/Rafael.C.Gonzalez.Richard.E.Woods.-.Digital.Image.Processing-Pearson.2007.pdf)
 
+## Best Resource to understand fundamentals of Image Processing
+
+https://www.drssridhar.com/?page_id=45
+
 ## BOOKS on OPENCV
 
 [Adrian Rosebrock - Practical Python and OpenCV-Py Image Search.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/14018024/Adrian.Rosebrock.-.Practical.Python.and.OpenCV-Py.Image.Search.pdf)
