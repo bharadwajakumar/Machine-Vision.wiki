@@ -67,6 +67,8 @@ https://www.drssridhar.com/?page_id=45
 
 https://gsp.humboldt.edu/olm/Courses/GSP_216/lessons/composites.html
 
+https://www.edge-ai-vision.com/2017/10/beyond-visible-light-applications-in-computer-vision/
+
 https://homepages.inf.ed.ac.uk/rbf/CVonline/LOCAL_COPIES/OWENS/LECT14/lecture12.html
 
 https://en.wikipedia.org/wiki/Histogram_equalization
