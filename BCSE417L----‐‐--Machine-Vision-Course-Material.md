@@ -39,6 +39,9 @@ https://www.cs.princeton.edu/courses/archive/spr02/cs496/outline.html
 
 [Rafael C. Gonzalez, Richard E. Woods - Digital Image Processing-Pearson Version 2](https://github.com/bharadwajakumar/Machine-Vision/files/14553159/Rafael.C.Gonzalez.Richard.E.Woods.-.Digital.Image.Processing-Pearson.2007.pdf)
 
+[Milan Sonka_Image Processing and Machine Vision.pdf](https://github.com/user-attachments/files/17972151/Milan.Sonka_Image.Processing.and.Machine.Vision.pdf)
+
+
 ## Best Resource to understand fundamentals of Image Processing
 
 https://www.drssridhar.com/?page_id=45
