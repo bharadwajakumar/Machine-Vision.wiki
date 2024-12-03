@@ -104,5 +104,6 @@ https://nanonets.com/blog/optical-flow/
 
 [optical-1.pdf](https://github.com/bharadwajakumar/Machine-Vision/files/15028385/optical-1.pdf)
 
+https://www.analyticsvidhya.com/blog/2021/05/image-segmentation-with-felzenszwalbs-algorithm/
 
 [DIGITAL_IMAGE_PROCESSING_NOTES.pdf](https://github.com/user-attachments/files/17976458/DIGITAL_IMAGE_PROCESSING_NOTES.pdf)
