@@ -107,3 +107,16 @@ https://nanonets.com/blog/optical-flow/
 https://www.analyticsvidhya.com/blog/2021/05/image-segmentation-with-felzenszwalbs-algorithm/
 
 [DIGITAL_IMAGE_PROCESSING_NOTES.pdf](https://github.com/user-attachments/files/17976458/DIGITAL_IMAGE_PROCESSING_NOTES.pdf)
+
+
+
+#New links
+
+https://www.dynamsoft.com/blog/insights/image-processing/image-processing-101-image-enhancement/
+
+[Computer_vision_Introduction.pdf](https://github.com/user-attachments/files/18306097/Computer_vision_Introduction.pdf)
+
+https://samirkhanal35.medium.com/contrast-stretching-f25e7c4e8e33
+
+https://en.wikipedia.org/wiki/Histogram_equalization
+
