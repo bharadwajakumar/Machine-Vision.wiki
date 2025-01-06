@@ -120,3 +120,6 @@ https://samirkhanal35.medium.com/contrast-stretching-f25e7c4e8e33
 
 https://en.wikipedia.org/wiki/Histogram_equalization
 
+https://cuitutorial.com/basic-relationships-between-pixels/
+
+
