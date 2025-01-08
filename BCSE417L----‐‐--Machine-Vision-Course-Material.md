@@ -122,6 +122,12 @@ https://en.wikipedia.org/wiki/Histogram_equalization
 
 https://cuitutorial.com/basic-relationships-between-pixels/
 
-https://www.youtube.com/watch?v=jZnpOb2XKZ4
+https://www.youtube.com/watch?v=WXKC_r-ky5A
+
+https://cuitutorial.com/basic-relationships-between-pixels/#google_vignette
+
+https://analyticsindiamag.com/ai-trends/a-guide-to-different-types-of-noises-and-image-denoising-methods/
+
+
 
 
