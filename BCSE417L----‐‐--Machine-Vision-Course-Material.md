@@ -122,4 +122,6 @@ https://en.wikipedia.org/wiki/Histogram_equalization
 
 https://cuitutorial.com/basic-relationships-between-pixels/
 
+https://www.youtube.com/watch?v=jZnpOb2XKZ4
+
 
