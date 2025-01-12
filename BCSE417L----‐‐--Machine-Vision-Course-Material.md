@@ -128,6 +128,8 @@ https://cuitutorial.com/basic-relationships-between-pixels/#google_vignette
 
 https://analyticsindiamag.com/ai-trends/a-guide-to-different-types-of-noises-and-image-denoising-methods/
 
+https://wiki.cloudfactory.com/docs/mp-wiki/augmentations/interpolation-methods
 
+https://x-engineer.org/bilinear-interpolation/
 
 
