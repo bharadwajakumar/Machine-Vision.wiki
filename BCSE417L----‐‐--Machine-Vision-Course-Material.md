@@ -60,7 +60,9 @@ https://www.drssridhar.com/?page_id=45
 
 ## Course Plan
 
-[BCSE417L_Machine_Vision_Course_plan[1].pdf](https://github.com/bharadwajakumar/Machine-Vision/files/13815238/BCSE417L_Machine_Vision_Course_plan.1.pdf)
+ 
+[BCSE417L_Machine_Vision_Course_plan.pdf](https://github.com/user-attachments/files/18393056/BCSE417L_Machine_Vision_Course_plan.pdf)
+
 
 
 ## Materials
