@@ -137,3 +137,5 @@ https://x-engineer.org/bilinear-interpolation/
 https://encord.com/blog/image-thresholding-image-processing/
 
 https://blog.roboflow.com/image-thresholding/
+
+https://medium.com/@haidarlina4/sobel-vs-canny-edge-detection-techniques-step-by-step-implementation-11ae6103a56a
