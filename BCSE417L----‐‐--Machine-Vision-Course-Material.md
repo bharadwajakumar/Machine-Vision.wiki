@@ -134,4 +134,6 @@ https://wiki.cloudfactory.com/docs/mp-wiki/augmentations/interpolation-methods
 
 https://x-engineer.org/bilinear-interpolation/
 
+https://encord.com/blog/image-thresholding-image-processing/
 
+https://blog.roboflow.com/image-thresholding/
