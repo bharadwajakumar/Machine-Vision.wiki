@@ -139,3 +139,7 @@ https://encord.com/blog/image-thresholding-image-processing/
 https://blog.roboflow.com/image-thresholding/
 
 https://medium.com/@haidarlina4/sobel-vs-canny-edge-detection-techniques-step-by-step-implementation-11ae6103a56a
+
+https://blog.roboflow.com/image-thresholding/
+
+https://www.geeksforgeeks.org/image-thresholding-techniques-in-computer-vision/
