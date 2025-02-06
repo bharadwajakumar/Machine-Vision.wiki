@@ -143,3 +143,5 @@ https://medium.com/@haidarlina4/sobel-vs-canny-edge-detection-techniques-step-by
 https://blog.roboflow.com/image-thresholding/
 
 https://www.geeksforgeeks.org/image-thresholding-techniques-in-computer-vision/
+
+https://medium.com/towards-data-science/canny-edge-detection-step-by-step-in-python-computer-vision-b49c3a2d8123
