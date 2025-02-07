@@ -145,3 +145,13 @@ https://blog.roboflow.com/image-thresholding/
 https://www.geeksforgeeks.org/image-thresholding-techniques-in-computer-vision/
 
 https://medium.com/towards-data-science/canny-edge-detection-step-by-step-in-python-computer-vision-b49c3a2d8123
+
+https://www.baeldung.com/cs/graph-based-segmentation
+
+https://www.kaggle.com/code/vipulgandhi/spectral-clustering-detailed-explanation
+
+[segmentation2_graphcuts.pdf](https://github.com/user-attachments/files/18709577/segmentation2_graphcuts.pdf)
+
+[Lecture11.pdf](https://github.com/user-attachments/files/18709581/Lecture11.pdf)
+
+[Normalized Graph cuts.pdf](https://github.com/user-attachments/files/18709604/Normalized.Graph.cuts.pdf)
