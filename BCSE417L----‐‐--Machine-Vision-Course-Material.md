@@ -155,3 +155,5 @@ https://www.kaggle.com/code/vipulgandhi/spectral-clustering-detailed-explanation
 [Lecture11.pdf](https://github.com/user-attachments/files/18709581/Lecture11.pdf)
 
 [Normalized Graph cuts.pdf](https://github.com/user-attachments/files/18709604/Normalized.Graph.cuts.pdf)
+
+https://www.youtube.com/watch?v=wQG-sdtmhVQ
