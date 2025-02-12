@@ -157,3 +157,5 @@ https://www.kaggle.com/code/vipulgandhi/spectral-clustering-detailed-explanation
 [Normalized Graph cuts.pdf](https://github.com/user-attachments/files/18709604/Normalized.Graph.cuts.pdf)
 
 https://www.youtube.com/watch?v=wQG-sdtmhVQ
+
+https://devskrol.com/2021/12/14/digital-image-processing-morphological-operations/
