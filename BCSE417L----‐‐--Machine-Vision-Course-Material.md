@@ -159,3 +159,9 @@ https://www.kaggle.com/code/vipulgandhi/spectral-clustering-detailed-explanation
 https://www.youtube.com/watch?v=wQG-sdtmhVQ
 
 https://devskrol.com/2021/12/14/digital-image-processing-morphological-operations/
+
+https://medium.com/@jaskaranbhatia/exploring-image-segmentation-techniques-watershed-algorithm-using-opencv-9f73d2bc7c5a
+
+https://www.aegissofttech.com/articles/watershed-algorithm-and-limitations.html
+
+
