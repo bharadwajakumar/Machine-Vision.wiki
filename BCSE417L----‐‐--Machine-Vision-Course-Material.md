@@ -164,4 +164,6 @@ https://medium.com/@jaskaranbhatia/exploring-image-segmentation-techniques-water
 
 https://www.aegissofttech.com/articles/watershed-algorithm-and-limitations.html
 
+https://datahacker.rs/013-optical-flow-using-horn-and-schunck-method/
 
+https://nanonets.com/blog/optical-flow/
